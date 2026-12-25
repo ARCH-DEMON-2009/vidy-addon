@@ -1,0 +1,35 @@
+{
+  "systemSetup": [],
+  "templateName": "custom",
+  "projectDependencies": [
+    {
+      "name": "Install Dependencies",
+      "command": "npm ci --ignore-scripts --include=dev"
+    }
+  ],
+  "codeChecks": [
+    {
+      "name": "Run Test Suite",
+      "command": "npm test"
+    }
+  ],
+  "buildSteps": [],
+  "runStep": [
+    {
+      "name": "Run Dev Server",
+      "command": "PORT=4000 npm start",
+      "port": 4000
+    }
+  ],
+  "deploySteps": [],
+  "cleanupFiles": [
+    ".env"
+  ],
+  "packageManager": "npm",
+  "envPaths": [
+    {
+      "name": "default",
+      "path": ".env"
+    }
+  ]
+}
